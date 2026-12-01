@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.93 9.93 0 0 0-8.55 15.03L2 22l5.09-1.34A9.98 9.98 0 1 0 12.04 2Zm0 18.17a8.21 8.21 0 0 1-4.19-1.14l-.3-.18-3.02.79.8-2.94-.2-.3a8.22 8.22 0 1 1 6.91 3.77Zm4.51-6.15c-.25-.12-1.46-.72-1.69-.8-.22-.08-.39-.12-.55.13-.16.24-.63.8-.77.96-.14.16-.29.18-.53.06-.25-.13-1.04-.38-1.98-1.22a7.43 7.43 0 0 1-1.37-1.7c-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.14.17-.24.25-.41.08-.16.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.47-.4-.4-.55-.41h-.47c-.16 0-.42.06-.64.31-.23.24-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.12.16 1.73 2.64 4.19 3.7.58.25 1.03.4 1.39.51.58.18 1.11.16 1.53.1.47-.07 1.46-.6 1.67-1.18.2-.58.2-1.08.14-1.18-.06-.1-.22-.16-.47-.28Z"/></symbol>
+  <symbol id="home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 21v-7h6v7"/></symbol>
+  <symbol id="services" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+  <symbol id="about" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.5 3.5 9 3l2 5-2 1.5a15 15 0 0 0 5.5 5.5L16 13l5 2-.5 2.5a3 3 0 0 1-3.3 2.4A15.5 15.5 0 0 1 4.1 6.8 3 3 0 0 1 6.5 3.5Z"/></symbol>
+  <symbol id="web" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="15" rx="2"/><path d="M3 8h18M7 6h.01M10 6h.01m-1 6-2 2 2 2m6-4 2 2-2 2"/></symbol>
+  <symbol id="store" viewBox="0 0 24 24"><path d="M4 10v10h16V10M3 4h18l-1 6H4zM8 20v-6h8v6"/></symbol>
+  <symbol id="portfolio" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M8 6V4h8v2M3 12h18m-10 0v2h2v-2"/></symbol>
+  <symbol id="layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5zm-9 9 9 5 9-5M3 16l9 5 9-5"/></symbol>
+  <symbol id="settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="m9.5 3-.5 2-1.6.7L5.5 5 4 7.5l1.5 1.4-.2 1.8L3.5 12l.7 2.8 2.1.1 1 1.5-.6 2 2.5 1.5 1.4-1.5h1.8l1.4 1.5 2.5-1.5-.6-2 1-1.5 2.1-.1.7-2.8-1.8-1.3-.2-1.8L20 7.5 18.5 5l-1.9.7-1.6-.7-.5-2z"/></symbol>
+  <symbol id="responsive" viewBox="0 0 24 24"><rect x="3" y="4" width="14" height="11" rx="1"/><path d="M8 19h6m-3-4v4"/><rect x="17" y="9" width="4" height="10" rx="1"/></symbol>
+  <symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20v-1a6 6 0 0 1 12 0v1M16 5a3 3 0 0 1 0 6m2 3a5 5 0 0 1 3 5v1"/></symbol>
+  <symbol id="support" viewBox="0 0 24 24"><path d="M4 13v-2a8 8 0 0 1 16 0v2M4 12h3v6H5a1 1 0 0 1-1-1zm16 0h-3v6h2a1 1 0 0 0 1-1zm0 6a3 3 0 0 1-3 3h-3"/></symbol>
+  <symbol id="shield" viewBox="0 0 24 24"><path d="m12 3 8 3v5c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6z"/><path d="m8.5 12 2.4 2.4 4.7-5"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></symbol>
+  <symbol id="plan" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="17" rx="2"/><path d="M8 4V2m8 2V2M4 9h16m-12 4h3m-3 4h7"/></symbol>
+  <symbol id="launch" viewBox="0 0 24 24"><path d="M14 4c3-2 6-1 6-1s1 3-1 6l-7 7-4-4zM8 12l-4 1-1 3 5 1m4-1 1 5 3-1 1-4"/><circle cx="15.5" cy="7.5" r="1"/></symbol>
+  <symbol id="edit" viewBox="0 0 24 24"><path d="m4 16 10-10 4 4-10 10-5 1zM14 6l2-2a2 2 0 0 1 3 3l-1 3"/></symbol>
+  <symbol id="chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h17M8 16v-4m4 4V7m4 9v-6m4 6V5"/></symbol>
+  <symbol id="file" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 13h6m-6 4h6"/></symbol>
+</svg>
