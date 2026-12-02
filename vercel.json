@@ -1,0 +1,107 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/index",
+      "destination": "/site/index",
+      "permanent": true
+    },
+    {
+      "source": "/site/index-service",
+      "destination": "/site/index",
+      "permanent": true
+    },
+    {
+      "source": "/site/about-service",
+      "destination": "/site/about",
+      "permanent": true
+    },
+    {
+      "source": "/site/contact-service",
+      "destination": "/site/contact",
+      "permanent": true
+    },
+    {
+      "source": "/site/services-service",
+      "destination": "/site/services",
+      "permanent": true
+    },
+    {
+      "source": "/site/sitemap-service",
+      "destination": "/site/sitemap",
+      "permanent": true
+    },
+    {
+      "source": "/site/backend-api-development",
+      "destination": "/site/backend-dev-service",
+      "permanent": true
+    },
+    {
+      "source": "/site/backend-api-development-service",
+      "destination": "/site/backend-dev-service",
+      "permanent": true
+    },
+    {
+      "source": "/site/data-analysis",
+      "destination": "/site/data-analysis-service",
+      "permanent": true
+    },
+    {
+      "source": "/site/ecommerce-development",
+      "destination": "/site/ecommerce-dev-service",
+      "permanent": true
+    },
+    {
+      "source": "/site/ecommerce-development-service",
+      "destination": "/site/ecommerce-dev-service",
+      "permanent": true
+    },
+    {
+      "source": "/site/hosting-deployment",
+      "destination": "/site/hosting-deployment-service",
+      "permanent": true
+    },
+    {
+      "source": "/site/mobile-app-development",
+      "destination": "/site/mobile-app-dev-service",
+      "permanent": true
+    },
+    {
+      "source": "/site/mobile-app-development-service",
+      "destination": "/site/mobile-app-dev-service",
+      "permanent": true
+    },
+    {
+      "source": "/site/publication-support",
+      "destination": "/site/publication-support-service",
+      "permanent": true
+    },
+    {
+      "source": "/site/research-assistance",
+      "destination": "/site/research-assistance-service",
+      "permanent": true
+    },
+    {
+      "source": "/site/website-development",
+      "destination": "/site/website-development-service",
+      "permanent": true
+    },
+    {
+      "source": "/site/website-maintenance",
+      "destination": "/site/website-maintenance-service",
+      "permanent": true
+    },
+    {
+      "source": "/site/website-maintenance-support",
+      "destination": "/site/website-maintenance-service",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/site/index"
+    }
+  ]
+}

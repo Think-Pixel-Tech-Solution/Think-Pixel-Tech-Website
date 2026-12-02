@@ -1,4 +1,4 @@
-﻿:root {
+:root {
   color-scheme: dark;
   --bg: #07101f;
   --surface: #101722;
@@ -718,18 +718,18 @@ body { font-size: 18px; }
   padding-inline: var(--page-gutter);
 }
 .offering-carousel { margin-inline: calc(-1 * var(--page-gutter)); }
-.mega-column:has(a[href^="research-assistance.html"]),
-.mega-column:has(a[href^="publication-support.html"]),
-.mega-column:has(a[href^="data-analysis.html"]),
-.offering-slide:has(a[href^="research-assistance.html"]),
-.offering-slide:has(a[href^="publication-support.html"]),
-.offering-slide:has(a[href^="data-analysis.html"]),
+.mega-column:has(a[href^="research-assistance-service.html"]),
+.mega-column:has(a[href^="publication-support-service.html"]),
+.mega-column:has(a[href^="data-analysis-service.html"]),
+.offering-slide:has(a[href^="research-assistance-service.html"]),
+.offering-slide:has(a[href^="publication-support-service.html"]),
+.offering-slide:has(a[href^="data-analysis-service.html"]),
 .service-card.service-research,
 .service-card.service-publication,
 .service-card.service-data,
-.footer-column a[href="research-assistance.html"],
-.footer-column a[href="publication-support.html"],
-.footer-column a[href="data-analysis.html"] {
+.footer-column a[href="research-assistance-service.html"],
+.footer-column a[href="publication-support-service.html"],
+.footer-column a[href="data-analysis-service.html"] {
   display: none;
 }
 
