@@ -5,7 +5,7 @@ const path = require("node:path");
 const vm = require("node:vm");
 
 const root = path.join(__dirname, "..");
-const html = fs.readFileSync(path.join(root, "pages", "contact.html"), "utf8");
+const html = fs.readFileSync(path.join(root, "site", "contact.html"), "utf8");
 const script = fs.readFileSync(path.join(root, "js", "script.js"), "utf8");
 const contactScript = script.slice(script.indexOf('const callbackDialog = document.querySelector(".callback-dialog");'));
 
