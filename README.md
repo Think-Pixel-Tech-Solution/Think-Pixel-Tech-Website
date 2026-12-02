@@ -17,4 +17,6 @@ Formspree acceptance does not guarantee final email delivery. Do not publish any
 
 To run the local form tests, install Node.js and run `node --test`.
 
+On Vercel, `vercel.json` serves the homepage at `/` and redirects homepage links to the current pages under `/site`. Add corresponding redirects when adding or renaming pages.
+
 All service categories are available through the shared navigation and service listings. The shared footer links to the sitemap; update the shared menu and `site/sitemap.html` when changing the offerings.
