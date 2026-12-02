@@ -3,7 +3,7 @@ document.body.classList.add("has-js");
 function interfaceIcon(name) {
   const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
   const use = document.createElementNS("http://www.w3.org/2000/svg", "use");
-  const spritePath = document.baseURI.includes("/pages/") ? "../assets/interface-icons.svg" : "assets/interface-icons.svg";
+  const spritePath = document.baseURI.includes("/site/") ? "../assets/interface-icons.svg" : "assets/interface-icons.svg";
   svg.classList.add("ui-icon");
   svg.setAttribute("aria-hidden", "true");
   svg.setAttribute("focusable", "false");
@@ -685,7 +685,7 @@ if (contactForm) {
     const channel = event.submitter && event.submitter.value === "whatsapp" ? "whatsapp" : "email";
     const service = get("service");
     const message = [
-      "Hello NAC Tech Solution,",
+      "Hello Think Pixel Tech Solution,",
       "",
       `I would like to enquire about ${service}.`,
       "",
